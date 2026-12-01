@@ -61,8 +61,8 @@ def extended(model, atoms, ids, request, output, session=None):
                 np.savez(output / ('frequency-%d.npz' % i), **{key:getattr(frequency,key).cpu().numpy() for key in ('hessian', 'eigenvalues', 'modes', 'atom_indices')})
             (output / 'frequencies.json').write_bytes(canonical(physical))
         else:
-            from peregrine_sim.sampling.generators import rattling
-            from peregrine_sim.sampling.selectors import select_structures
+            from peregrine_sampling.generators import rattling
+            from peregrine_sampling.selectors import select_structures
             from peregrine_sim.io import state_to_atoms
             if len(atoms) != 1:
                 raise ValueError('Sampling generation requires exactly one seed structure')
