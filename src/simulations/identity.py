@@ -17,6 +17,6 @@ def identity(provider: str) -> dict:
         paths += sorted((root / "src/utils/analysis").glob("*.py"))
     files = {str(p.relative_to(root)): hashlib.sha256(p.read_bytes()).hexdigest() for p in paths}
     dependencies = (
-        "ase", "numpy", "torch", "peregrine-pot", "peregrine-sim", "jsonschema")
+        "ase", "numpy", "torch", "peregrine-pot", "peregrine-sim", "peregrine-sampling", "jsonschema")
     return dict(files=files, sha256=hashlib.sha256(json.dumps(files,sort_keys=True).encode()).hexdigest(),
                 versions={name:version(name) for name in dependencies})
