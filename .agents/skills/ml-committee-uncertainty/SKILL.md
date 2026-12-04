@@ -4,6 +4,9 @@ description: Quantify prediction uncertainty of MACE MLIPs using committee (ense
 category: [machine-learning, materials, chemistry]
 ---
 
+For the Peregrine provider, use the [Peregrine skill](../ml-peregrine-calibration/SKILL.md) and its versioned contracts. The native workflow below remains available.
+
+
 # MACE Committee Model Uncertainty Quantification
 
 ## Goal

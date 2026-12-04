@@ -4,6 +4,9 @@ description: Benchmark MLIP accuracy against a labeled dataset — compute MAE/R
 category: [machine-learning, materials, chemistry]
 ---
 
+For the Peregrine provider, use the [Peregrine skill](../ml-peregrine-training/SKILL.md) and its versioned contracts. The native workflow below remains available.
+
+
 # Benchmark Machine Learning Interatomic Potentials (MLIP)
 
 This skill evaluates the accuracy of a given MLIP against an existing ground-truth dataset (e.g., DFT calculations or a higher-fidelity foundation potential). It computes the Mean Absolute Error (MAE) and Root Mean Square Error (RMSE) for both energy (per atom) and atomic forces, and optionally stress. It also generates parity plots for visual inspection of the model's correlation.

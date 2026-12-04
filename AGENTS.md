@@ -58,3 +58,10 @@ python configure_mcp.py --scope global    # write to global user config
 ```
 
 See `README.md` for full installation instructions.
+
+## Peregrine and managed Campaigns
+
+For Peregrine training/sampling/simulation use `docs/peregrine-skills.md` and its
+focused skills. For Anvil-managed work its ownership and approved-plan rules
+replace standalone research-plan bookkeeping; do not create a second scheduler
+or Campaign ledger. Standalone tools and upstream skills remain available.

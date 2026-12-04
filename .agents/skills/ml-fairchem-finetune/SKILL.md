@@ -3,6 +3,9 @@ name: ml-fairchem-finetune
 description: Fine-tune Fairchem machine learning interatomic potentials (UMA, ESEN) on custom datasets.
 category: [machine-learning]
 ---
+
+For the Peregrine provider, use the [Peregrine skill](../ml-peregrine-training/SKILL.md) and its versioned contracts. The native workflow below remains available.
+
 # Fairchem Fine-tuning
 
 ## Goal
