@@ -3,6 +3,9 @@ name: ml-mace-finetune
 description: Fine-tune MACE machine learning interatomic potentials on custom datasets.
 category: [machine-learning]
 ---
+
+For the Peregrine provider, use the [Peregrine skill](../ml-peregrine-training/SKILL.md) and its versioned contracts. The native workflow below remains available.
+
 # MACE Fine-tuning
 
 ## Goal
