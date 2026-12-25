@@ -1,9 +1,11 @@
 # Peregrine scientific skills
 
-Stage 2 of the Peregrine skills/workflow plan. Provider baseline: Peregrine
-`ac911569d4c0beae805599043e007ec44843e93a` (main/dev, PR #30).
-These are scientific instructions, not an executable workflow engine. Typed plan
-preflight and end-to-end recipe acceptance are subsequent stages.
+Use the pinned Peregrine checkout and its installed worker. For the multi-head
+examples in this guide the verified provider is Peregrine
+`049c05d4cc07265d03e37c068e4046d15baa82f6` (PR #47). Earlier pins may lack
+the templates. Check `docs/LLM_WORKFLOWS.md`, `docs/WORKFLOW_PREFLIGHT.md`
+and the checkout's `AGENTS.md` before planning. Typed preflight validates
+metadata. Inspect deferred steps and actual files before execution.
 
 ## Ownership and project notes
 
@@ -47,7 +49,7 @@ using existing provider/recipe receipts; no new skill execution scripts are adde
 
 | Need | Skill |
 |---|---|
-| Dataset audit, training and PEFT selection | [Training](../.agents/skills/ml-peregrine-training/SKILL.md) |
+| Dataset audit, training, multi-head replay and PEFT selection | [Training](../.agents/skills/ml-peregrine-training/SKILL.md) |
 | Candidate generation and label-budget selection | [Sampling](../.agents/skills/ml-peregrine-sampling/SKILL.md) |
 | MD, bias and restart acceptance | [Simulation](../.agents/skills/mat-peregrine-simulation/SKILL.md) |
 | Force/energy coverage and transfer | [Calibration](../.agents/skills/ml-peregrine-calibration/SKILL.md) |
@@ -65,4 +67,4 @@ SimulationSession construction/load signatures matched. Training methods JSON an
 calibration/retention CLI help completed. This checks documentation/API integration,
 not new MD/training scientific acceptance. No environment was changed.
 The repository has no pull-request CI; its existing main workflow builds/deploys
-documentation. Stage 3 still must supply machine-validated plans and negative tests.
+documentation. At this stage machine-validated plans and negative tests were pending.
