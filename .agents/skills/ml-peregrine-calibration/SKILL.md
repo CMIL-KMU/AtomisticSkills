@@ -14,7 +14,7 @@ Assess energy and force uncertainty coverage and transfer for a Peregrine ensemb
 Read the [shared provider and execution contract](../../../docs/peregrine-skills.md) before execution.
 
 1. Start from frozen independently initialized/fine-tuned ensemble members and disjoint train, validation, calibration and test identities. Verify the actual checkpoint hashes differ. Same-foundation models can have strongly correlated errors even with different seeds.
-2. Keep the same physical target and head convention across members. Different replay and target heads with different DFT references cannot form a calibrated ensemble. Evaluate each member on identical ordered structures with the existing Peregrine evaluation example. Retain atom counts, reference labels, prediction arrays, model identity and dataset hashes.
+2. Confirm members predict the same physical target with the same energy reference. Evaluate each member on identical ordered structures with the existing Peregrine evaluation example. Retain atom counts, reference labels, prediction arrays, model identity and dataset hashes.
 3. From a pinned Peregrine checkout inspect the existing reporting entrypoint before supplying the prediction directories and split manifest:
 
 ```bash
