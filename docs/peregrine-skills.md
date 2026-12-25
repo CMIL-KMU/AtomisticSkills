@@ -1,9 +1,10 @@
 # Peregrine scientific skills
 
-Stage 2 of the Peregrine skills/workflow plan. Provider baseline: Peregrine
-`ac911569d4c0beae805599043e007ec44843e93a` (main/dev, PR #30).
-These are scientific instructions, not an executable workflow engine. Typed plan
-preflight and end-to-end recipe acceptance are subsequent stages.
+Run the example modules from a matching Peregrine checkout and environment.
+The evaluation commands were checked against provider revision
+`049c05d4cc07265d03e37c068e4046d15baa82f6`. Check the selected revision's
+`docs/LLM_WORKFLOWS.md` for planning and preflight. Verify deferred inputs
+and actual files before execution.
 
 ## Ownership and project notes
 
@@ -65,4 +66,4 @@ SimulationSession construction/load signatures matched. Training methods JSON an
 calibration/retention CLI help completed. This checks documentation/API integration,
 not new MD/training scientific acceptance. No environment was changed.
 The repository has no pull-request CI; its existing main workflow builds/deploys
-documentation. Stage 3 still must supply machine-validated plans and negative tests.
+documentation. At this stage machine-validated plans and negative tests were pending.
